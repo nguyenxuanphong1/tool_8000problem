@@ -1,0 +1,12 @@
+# Bỏ qua service account credentials
+service_account.json
+
+# Cache Python
+__pycache__/
+*.pyc
+
+# Log files
+*.log
+
+# Môi trường ảo
+.env
